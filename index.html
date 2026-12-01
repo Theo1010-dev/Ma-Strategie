@@ -27,7 +27,7 @@
   padding-bottom:env(safe-area-inset-bottom,0px);
 }
 @media (prefers-color-scheme: dark){
-  :root:not([data-theme="light"]){
+  :root:not([data-theme]){
     --bg:#0F1816; --surface:#17231F; --surface-2:#22302B; --ink:#E3EDE9; --ink-2:#A6B8B2; --ink-3:#7E918B; --line:#2E403A;
     --good:#41B595; --warn:#EF8E72; --focus:#8AA5F2; --on-ink:#0F1816; --amber:#E4A64C;
     --c0:#41B595; --c1:#8AA5F2; --c2:#E4A64C; --c3:#BD93EE; --c4:#8C9C96; --c5:#F08A6E; --c6:#4FC3D3; --c7:#B5C45A; --c8:#E58BBE;
@@ -40,9 +40,51 @@
   --c0:#41B595; --c1:#8AA5F2; --c2:#E4A64C; --c3:#BD93EE; --c4:#8C9C96; --c5:#F08A6E; --c6:#4FC3D3; --c7:#B5C45A; --c8:#E58BBE;
   color-scheme: dark;
 }
+:root[data-theme="ocean"]{
+  --bg:#E3EDF6; --surface:#F7FAFD; --surface-2:#D3E2F0; --ink:#0F2A44; --ink-2:#45607A; --ink-3:#6B8399; --line:#BED0E1;
+  --good:#14689F; --warn:#B3402A; --focus:#2D50A6; --on-ink:#F7FAFD; --amber:#A9680B;
+  --c0:#14689F; --c1:#0F8C9C; --c2:#A9680B; --c3:#7646AE; --c4:#7C93A8; --c5:#B4533A; --c6:#2D8F5F; --c7:#6B7A1F; --c8:#A63D74; 
+  --bg-img:linear-gradient(180deg,#D2E4F4 0,#E3EDF6 360px); color-scheme:light;
+}
+:root[data-theme="sand"]{
+  --bg:#F1EADD; --surface:#FCF8F0; --surface-2:#E7DDC9; --ink:#33261A; --ink-2:#6A5A47; --ink-3:#8F7F6C; --line:#D9CDB6;
+  --good:#55772A; --warn:#B03A25; --focus:#2D50A6; --on-ink:#FCF8F0; --amber:#A9680B;
+  --c0:#B4572B; --c1:#2F7A8C; --c2:#A9680B; --c3:#7646AE; --c4:#9A8C78; --c5:#8A3D2B; --c6:#55772A; --c7:#6B7A1F; --c8:#A63D74; 
+  --bg-img:linear-gradient(180deg,#F6DFC0 0,#F1EADD 380px); color-scheme:light;
+}
+:root[data-theme="lavender"]{
+  --bg:#ECE9F6; --surface:#F8F6FD; --surface-2:#DDD8EE; --ink:#241B4B; --ink-2:#5A5183; --ink-3:#8179A8; --line:#CCC5E3;
+  --good:#2F7D6B; --warn:#B03A25; --focus:#4B3FB0; --on-ink:#F8F6FD; --amber:#A9680B;
+  --c0:#5B3FB0; --c1:#2F7D6B; --c2:#A9680B; --c3:#C0508C; --c4:#8E86B4; --c5:#B4533A; --c6:#2D6FA6; --c7:#6B7A1F; --c8:#A63D74; 
+  --bg-img:linear-gradient(180deg,#DFD8F5 0,#ECE9F6 360px); color-scheme:light;
+}
+:root[data-theme="rose"]{
+  --bg:#F7E9EE; --surface:#FDF6F8; --surface-2:#EED7DF; --ink:#43162B; --ink-2:#7B4A60; --ink-3:#A0788A; --line:#E5C7D2;
+  --good:#2E7D5B; --warn:#B03A25; --focus:#4B3FB0; --on-ink:#FDF6F8; --amber:#A9680B;
+  --c0:#B02E64; --c1:#2F7A8C; --c2:#A9680B; --c3:#7646AE; --c4:#A58896; --c5:#B4533A; --c6:#2E7D5B; --c7:#6B7A1F; --c8:#8A2D6B; 
+  --bg-img:linear-gradient(180deg,#F8D9E4 0,#F7E9EE 360px); color-scheme:light;
+}
+:root[data-theme="midnight"]{
+  --bg:#0B1220; --surface:#131C2F; --surface-2:#1D2A44; --ink:#E6EEFA; --ink-2:#A5B6D0; --ink-3:#7B8EAB; --line:#2A3A58;
+  --good:#4FC3A1; --warn:#F0907A; --focus:#8AA5F2; --on-ink:#0B1220; --amber:#E4A64C;
+  --c0:#5AA9F0; --c1:#4FC3A1; --c2:#E4A64C; --c3:#BD93EE; --c4:#8C9CB6; --c5:#F08A6E; --c6:#4FC3D3; --c7:#B5C45A; --c8:#E58BBE; 
+  --bg-img:linear-gradient(180deg,#14213D 0,#0B1220 380px); color-scheme:dark;
+}
+:root[data-theme="black"]{
+  --bg:#000000; --surface:#0E0E10; --surface-2:#1B1B1F; --ink:#F4F4F5; --ink-2:#B0B0B6; --ink-3:#85858C; --line:#2A2A30;
+  --good:#5BD6A8; --warn:#F0907A; --focus:#8AA5F2; --on-ink:#000000; --amber:#E4A64C;
+  --c0:#5BD6A8; --c1:#8AA5F2; --c2:#E4A64C; --c3:#BD93EE; --c4:#8E8E96; --c5:#F08A6E; --c6:#4FC3D3; --c7:#B5C45A; --c8:#E58BBE; 
+  --bg-img:none; color-scheme:dark;
+}
+:root[data-theme="sunset"]{
+  --bg:#1A1220; --surface:#241A2C; --surface-2:#32243D; --ink:#F6ECEF; --ink-2:#C8B3C0; --ink-3:#9C8696; --line:#41304D;
+  --good:#7DD3A8; --warn:#FF9A82; --focus:#9DB3FF; --on-ink:#1A1220; --amber:#F2B15A;
+  --c0:#FF8A6B; --c1:#F2B15A; --c2:#7DD3A8; --c3:#C79BFF; --c4:#A894B2; --c5:#FF7BA9; --c6:#5FC7D9; --c7:#C6D36A; --c8:#F28AC4; 
+  --bg-img:linear-gradient(180deg,#3A1F3F 0,#1A1220 400px); color-scheme:dark;
+}
 html{scroll-padding-top:env(safe-area-inset-top,0px);}
 *,*::before,*::after{box-sizing:inherit;}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;}
+body{margin:0;background:var(--bg);background-image:var(--bg-img,none);background-repeat:no-repeat;color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.5;-webkit-font-smoothing:antialiased;-webkit-tap-highlight-color:transparent;}
 button,input,textarea,select{font:inherit;color:inherit;}
 button{cursor:pointer;}
 button:disabled{opacity:.45;cursor:not-allowed;}
@@ -99,6 +141,14 @@ main{max-width:560px;margin:0 auto;padding:4px 20px calc(110px + env(safe-area-i
 .amount input{font-family:var(--display);font-weight:750;font-size:40px;line-height:1.1;width:5ch;border:none;border-bottom:2.5px solid var(--ink);background:transparent;padding:0 2px;border-radius:0;}
 .amount span{font-family:var(--display);font-size:28px;font-weight:700;}
 .quick{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px;}
+.theme-grid{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:8px;}
+.theme-btn{display:flex;align-items:center;gap:10px;text-align:left;border:1.5px solid var(--line);background:var(--bg);border-radius:var(--r-s);padding:9px 10px;font-size:14.5px;font-weight:600;}
+.theme-btn[aria-pressed="true"]{border-color:var(--ink);box-shadow:0 0 0 1.5px var(--ink);}
+.theme-dots{display:flex;flex:none;}
+.theme-dots i{width:16px;height:16px;border-radius:50%;border:1.5px solid rgba(128,128,128,.45);margin-left:-5px;}
+.theme-dots i:first-child{margin-left:0;background:var(--a);}
+.theme-dots i:nth-child(2){background:var(--b);}
+.theme-dots i:nth-child(3){background:var(--c);}
 .chip{border:1.5px solid var(--line);background:var(--bg);border-radius:999px;padding:6px 13px;font-size:14px;}
 .chip[aria-pressed="true"]{background:var(--ink);color:var(--on-ink);border-color:var(--ink);}
 
@@ -294,6 +344,27 @@ dialog::backdrop{background:rgba(8,18,15,.5);}
 .pick{display:grid;grid-template-columns:14px 1fr auto;gap:12px;align-items:center;width:100%;text-align:left;background:var(--bg);border:1.5px solid var(--line);border-radius:var(--r-m);padding:12px 14px;margin-top:8px;}
 .pick b{display:block;font-size:15.5px;}
 .pick small{color:var(--ink-2);font-size:13px;}
+.imp-sum{background:var(--bg);border:1.5px solid var(--line);border-radius:var(--r-m);padding:12px 14px;margin-top:12px;font-size:15px;}
+.imp-sum ul{margin:6px 0 0;padding-left:20px;}
+.imp-sum p{margin:6px 0 0;}
+.imp-row{border:1.5px solid var(--line);border-radius:var(--r-m);padding:12px 12px 10px;margin-top:10px;background:var(--surface);}
+.imp-row.st-check{border-color:var(--warn);}
+.imp-row.st-fixed{border-color:var(--amber);}
+.imp-top{display:flex;align-items:center;gap:10px;}
+.imp-top select{flex:1;min-width:0;background:var(--bg);border:1.5px solid var(--line);border-radius:var(--r-s);padding:9px 10px;font-size:16px;font-weight:700;color:var(--ink);}
+.imp-read{font-size:12.5px;color:var(--ink-3);margin-top:6px;line-height:1.35;}
+.imp-badge{display:inline-block;font-size:12.5px;font-weight:700;border-radius:999px;padding:2px 10px;border:1.5px solid var(--line);}
+.imp-badge.b-ok{color:var(--good);border-color:var(--good);}
+.imp-badge.b-fix{color:var(--amber);border-color:var(--amber);}
+.imp-badge.b-bad{color:var(--warn);border-color:var(--warn);}
+.imp-badge.b-mute{color:var(--ink-2);}
+.imp-note{font-size:13.5px;color:var(--ink-2);margin-top:6px;}
+.imp-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:8px;margin-top:10px;}
+.imp-grid .field{font-size:12px;}
+.imp-grid .field input{padding:9px 8px;font-size:16px;}
+.imp-delta{font-size:14.5px;margin-top:8px;}
+.imp-warn{color:var(--warn);font-size:14px;margin-top:6px;}
+.imp-row.st-miss{border-style:dashed;}
 .diff{border-top:1px solid var(--line);padding:10px 0;font-size:15px;}
 .diff:first-child{border-top:none;}
 .diff b{display:block;}
@@ -2125,7 +2196,12 @@ function deleteLine(id, sold){
   toast(sold ? 'Vente notée, ligne supprimée.' : 'Ligne supprimée.');
 }
 
-/* --- Mise à jour par capture d'écran (lecture sur le téléphone) --- */
+/* --- Mise à jour par capture d'écran (lecture sur le téléphone) ---
+   1. L'image est préparée (gris, contraste), puis lue par Tesseract (sur le téléphone, rien n'est envoyé).
+   2. Chaque ligne du portefeuille est reconstruite avec 5 chiffres : cours, parts, prix de revient, valeur, +/- latente.
+      Ces chiffres doivent se recouper (valeur = parts × cours ; latente = valeur − parts × prix de revient).
+      Si un chiffre est mal lu, l'appli le corrige avec les autres. Si ça ne colle toujours pas, la ligne est relue en grand.
+   3. Tu vérifies et tu peux tout corriger avant de valider. */
 const TESS = {
   script:'https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js',
   workerPath:'https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/worker.min.js',
@@ -2145,69 +2221,302 @@ function loadTesseract(){
   });
   return tessP;
 }
-async function prepImage(file){
-  try {
-    if (typeof createImageBitmap !== 'function') return file;
-    const bmp = await createImageBitmap(file);
-    const scale = bmp.width < 900 ? 2 : (bmp.width > 1600 ? 1600 / bmp.width : 1);
-    const w = Math.round(bmp.width * scale), h = Math.round(bmp.height * scale);
-    const cv = document.createElement('canvas'); cv.width = w; cv.height = h;
-    const cx = cv.getContext('2d', { willReadFrequently:true });
-    cx.drawImage(bmp, 0, 0, w, h);
-    const im = cx.getImageData(0, 0, w, h), d = im.data;
-    let sum = 0, n = 0;
-    for (let i = 0; i < d.length; i += 64) { sum += 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]; n++; }
-    const dark = sum / n < 110;
-    for (let i = 0; i < d.length; i += 4) { let g = 0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]; if (dark) g = 255 - g; d[i] = d[i + 1] = d[i + 2] = g; }
-    cx.putImageData(im, 0, 0);
-    return await new Promise(res => cv.toBlob(b => res(b || file), 'image/png'));
-  } catch (e) { return file; }
+/* --- Image : gris, contraste étiré, inversée si thème sombre --- */
+async function decodeImage(file){
+  if (typeof createImageBitmap === 'function') { try { return await createImageBitmap(file); } catch (e) { /* on tente l'autre voie */ } }
+  return await new Promise((res, rej) => {
+    const url = URL.createObjectURL(file), im = new Image();
+    im.onload = () => { res(im); setTimeout(() => URL.revokeObjectURL(url), 1000); };
+    im.onerror = () => { URL.revokeObjectURL(url); rej(new Error('img')); };
+    im.src = url;
+  });
 }
-async function ocrImage(file, onProgress){
+function toGray(cv){
+  const cx = cv.getContext('2d', { willReadFrequently:true });
+  const im = cx.getImageData(0, 0, cv.width, cv.height), d = im.data, n = d.length / 4;
+  const hist = new Uint32Array(256); let sum = 0;
+  for (let i = 0; i < d.length; i += 4) { const g = Math.round(0.299 * d[i] + 0.587 * d[i + 1] + 0.114 * d[i + 2]); d[i] = g; hist[g]++; sum += g; }
+  const dark = sum / n < 110;
+  let lo = 0, hi = 255, acc = 0;
+  for (let k = 0; k < 256; k++) { acc += hist[k]; if (acc >= n * 0.01) { lo = k; break; } }
+  acc = 0;
+  for (let k = 255; k >= 0; k--) { acc += hist[k]; if (acc >= n * 0.01) { hi = k; break; } }
+  if (hi - lo < 40) { lo = 0; hi = 255; }
+  const span = hi - lo;
+  for (let i = 0; i < d.length; i += 4) {
+    let g = (d[i] - lo) * 255 / span; g = g < 0 ? 0 : (g > 255 ? 255 : g);
+    if (dark) g = 255 - g;
+    d[i] = d[i + 1] = d[i + 2] = g; d[i + 3] = 255;
+  }
+  cx.putImageData(im, 0, 0);
+}
+async function prepCanvas(file){
+  const bmp = await decodeImage(file);
+  const bw = bmp.width || bmp.naturalWidth, bh = bmp.height || bmp.naturalHeight;
+  const scale = bw < 900 ? 2 : (bw > 1800 ? 1800 / bw : 1);
+  const cv = document.createElement('canvas'); cv.width = Math.round(bw * scale); cv.height = Math.round(bh * scale);
+  const cx = cv.getContext('2d', { willReadFrequently:true });
+  cx.imageSmoothingQuality = 'high';
+  cx.drawImage(bmp, 0, 0, cv.width, cv.height);
+  if (bmp.close) bmp.close();
+  toGray(cv);
+  return cv;
+}
+/* Découpe une bande de l'image et l'agrandit pour la relire (fond blanc autour) */
+function cropCanvas(cv, y0, y1, factor){
+  y0 = Math.max(0, Math.floor(y0)); y1 = Math.min(cv.height, Math.ceil(y1));
+  const h = Math.max(1, y1 - y0), pad = 24;
+  let f = factor; if (cv.width * f > 3600) f = 3600 / cv.width;
+  const out = document.createElement('canvas');
+  out.width = Math.round(cv.width * f) + pad * 2; out.height = Math.round(h * f) + pad * 2;
+  const cx = out.getContext('2d');
+  cx.fillStyle = '#fff'; cx.fillRect(0, 0, out.width, out.height);
+  cx.imageSmoothingQuality = 'high';
+  cx.drawImage(cv, 0, y0, cv.width, h, pad, pad, out.width - pad * 2, out.height - pad * 2);
+  return out;
+}
+/* --- Lecture du texte, avec la position de chaque ligne --- */
+let ocrProg = null;
+async function makeWorker(){
   const T = await loadTesseract();
-  const worker = await T.createWorker('fra', 1, { workerPath:TESS.workerPath, corePath:TESS.corePath, langPath:TESS.langPath,
-    logger:m => { if (onProgress && m && typeof m.progress === 'number') onProgress(m.status || '', m.progress); } });
-  try { const { data } = await worker.recognize(file); return (data && data.text) || ''; }
-  finally { try { await worker.terminate(); } catch (e) { /* rien */ } }
+  return T.createWorker('fra', 1, { workerPath:TESS.workerPath, corePath:TESS.corePath, langPath:TESS.langPath,
+    logger:m => { if (ocrProg && m && typeof m.progress === 'number') ocrProg(m.status || '', m.progress); } });
 }
-/* Lit le texte d'une capture de la page PEA de BoursoBank */
-const AMT = '(\\d{1,3}(?:[ .\\u00a0\\u202f]?\\d{3})*,\\d{2,4})';
-function amt(x){ return parseNum(String(x).replace(/[ .\u00a0\u202f](?=\d{3}(?:\D|$))/g, '')); }
-function parseBourso(text){
-  const raw = String(text || '').replace(/\r/g, '').replace(/[\u00a0\u202f]/g, ' ');
-  const lines = raw.split('\n').map(x => x.trim()).filter(Boolean);
-  const out = { cash:null, lines:[] };
-  const cashLine = raw.match(new RegExp('Solde\\s+Esp[eèé]ces[^\\n]*?(?:\\d{2}/\\d{2}/\\d{4})?[^\\d\\n]*' + AMT));
-  if (cashLine) out.cash = amt(cashLine[1]);
-  const pruRe = new RegExp('^' + AMT + '\\s*(?:€|E|e|C)?\\s*[/|]\\s*(\\d+(?:[.,]\\d+)?)\\s*$');
-  const coursRe = new RegExp(AMT + '\\s*(?:€|E|e|C)?\\s*[+\\-–]\\s*\\d');
-  const headerRe = /^(valeur|cours|px\.?|trier|montant|comptes|ordres|listes|march|menu|plan d|épargner|dès|risque|vue instantan|total|évaluation|solde)/i;
-  let block = [];
-  lines.forEach(line => {
-    const m = line.match(pruRe);
-    if (!m) { block.push(line); return; }
-    const pru = amt(m[1]), parts = parseNum(m[2]);
-    let price = NaN, nameParts = [], value = NaN;
-    block.forEach(b => {
-      const c = b.match(coursRe);
-      if (c && !isFinite(price)) { price = amt(c[1]); return; }
-      if (headerRe.test(b)) { nameParts = []; return; }
-      const letters = (b.match(/[A-Za-zÀ-ÿ]/g) || []).length, upp = (b.match(/[A-ZÀ-Þ]/g) || []).length;
-      const v = b.match(new RegExp(AMT + '\\s*€'));
-      if (v && !isFinite(value)) value = amt(v[1]);
-      if (letters >= 3 && upp / letters > 0.6) nameParts.push(b.replace(/\d[\d\s.,]*\s*€.*$/, '').replace(/[»>›<«]+/g, '').trim());
-    });
-    if (!isFinite(price) && isFinite(value) && parts > 0) price = value / parts;
-    if (isFinite(price) && isFinite(value) && parts > 0 && Math.abs(price * parts - value) / value > 0.08 && Math.abs(price * parts - value / 100) / (value / 100) < 0.08) value = value / 100;
-    const name = nameParts.join(' ').replace(/\s+/g, ' ').trim();
-    if (isFinite(parts) && parts > 0 && name) out.lines.push({ name, parts, price:isFinite(price) ? Math.round(price * 10000) / 10000 : null, pru:isFinite(pru) ? pru : null, value:isFinite(value) ? value : null });
-    block = [];
+async function ocrCanvas(worker, cv, psm){
+  try { await worker.setParameters({ tessedit_pageseg_mode:String(psm || 3), preserve_interword_spaces:'1' }); } catch (e) { /* rien */ }
+  const blob = await new Promise(res => cv.toBlob(b => res(b), 'image/png'));
+  const r = await worker.recognize(blob, {}, { text:true, blocks:true });
+  const data = (r && r.data) || {};
+  const lines = (data.lines || []).filter(l => l && l.bbox && String(l.text || '').trim())
+    .map(l => ({ text:String(l.text).trim(), x0:l.bbox.x0, y0:l.bbox.y0, x1:l.bbox.x1, y1:l.bbox.y1 }));
+  return { text:data.text || '', lines, w:cv.width, h:cv.height };
+}
+/* --- Chiffres : toutes les lectures possibles d'un nombre mal lu --- */
+function numCands(raw){
+  const out = [];
+  const add = (v, pen) => {
+    if (!isFinite(v) || v < 0) return;
+    const k = out.findIndex(x => Math.abs(x.v - v) < 1e-9);
+    if (k < 0) out.push({ v, pen }); else if (pen < out[k].pen) out[k].pen = pen;
+  };
+  const s = String(raw == null ? '' : raw).replace(/[Oo]/g, '0').replace(/[Il|]/g, '1').replace(/[\s  ]/g, '');
+  if (!/\d/.test(s)) return out;
+  let ip, dp = '', m;
+  if ((m = s.match(/^(\d{1,3}(?:\.\d{3})+),(\d{1,4})$/))) { ip = m[1].replace(/\./g, ''); dp = m[2]; }
+  else if ((m = s.match(/^(\d+)[.,](\d{1,4})$/))) { ip = m[1]; dp = m[2]; }
+  else if ((m = s.match(/^(\d+)[.,]$/))) { ip = m[1]; }
+  else ip = s.replace(/\D/g, '');
+  const trailing = /[.,]$/.test(s);
+  add(parseFloat(ip + (dp ? '.' + dp : '')), trailing ? 2 : (dp.length >= 3 ? 3 : 0));          /* un cours a 2 décimales : 3 ou 4 est suspect */
+  if (dp.length >= 3) for (let k = 0; k < dp.length; k++) { const d2 = dp.slice(0, k) + dp.slice(k + 1); if (d2.length === 2) add(parseFloat(ip + '.' + d2), 2); }   /* chiffre en trop */
+  if (!dp && !trailing && ip.length >= 3) add(parseFloat(ip.slice(0, -2) + '.' + ip.slice(-2)), 1);   /* virgule perdue */
+  if (ip.length >= 3) for (let k = 0; k < ip.length; k++) add(parseFloat(ip.slice(0, k) + ip.slice(k + 1) + (dp ? '.' + dp : '')), 3);   /* chiffre en trop */
+  if (dp.length === 3) add(parseFloat(ip + dp), 2);                                                    /* 1.241 = 1241 */
+  for (const dg of '123456789') add(parseFloat(dg + ip + (dp ? '.' + dp : '')), 4);                    /* chiffre de tête perdu */
+  return out;
+}
+function dedupe(list){
+  const out = [];
+  list.forEach(c => {
+    if (c.v == null) { if (!out.some(x => x.v == null)) out.push(c); return; }
+    const k = out.findIndex(x => x.v != null && Math.abs(x.v - c.v) < 1e-9);
+    if (k < 0) out.push(c); else if (c.pen < out[k].pen) out[k].pen = c.pen;
   });
   return out;
 }
+const round4 = x => Math.round(x * 10000) / 10000;
+/* Recoupe les 5 chiffres d'une ligne et choisit la lecture la plus plausible (le moins de corrections possible) */
+function solveRow(o){
+  const NONE = { v:null, pen:6 };
+  const base = { P:numCands(o.priceRaw), N:numCands(o.partsRaw).filter(c => c.v > 0), R:numCands(o.pruRaw), V:[], L:[] };
+  const fr = o.valFrags || [];
+  fr.forEach(f => numCands(f).forEach(c => base.V.push(c)));
+  /* « 160, » + « 60,58 » : la partie entière d'une lecture et les décimales de l'autre */
+  fr.forEach(a => fr.forEach(b => { if (a !== b && /\d,$/.test(a.trim()) && /\d[.,]\d{2}$/.test(b.trim())) numCands(a.trim().replace(/,$/, '') + ',' + b.trim().split(/[.,]/).pop()).forEach(c => base.V.push({ v:c.v, pen:c.pen + 2 })); }));
+  if (o.latRaw != null) {
+    const neg = o.latSign === '-';
+    numCands(o.latRaw).filter(c => c.pen <= 2).forEach(c => { base.L.push({ v:neg ? -c.v : c.v, pen:c.pen }); if (c.v !== 0) base.L.push({ v:neg ? c.v : -c.v, pen:c.pen + 2 }); });
+  }
+  const run = maxPen => {
+    const cap = l => l.sort((x, y) => x.pen - y.pen).slice(0, 40);
+    const keep = l => cap(l.filter(c => c.pen <= maxPen));
+    const b = { P:keep(base.P), N:keep(base.N), R:keep(base.R), V:keep(base.V), L:keep(base.L) };
+    /* chiffres déduits des autres (seulement à partir de lectures plausibles) */
+    const near = l => l.filter(c => c.pen <= 3).slice(0, 6);
+    const q = { P:near(b.P), N:near(b.N), R:near(b.R), V:near(b.V), L:near(b.L) };
+    const dP = [], dN = [], dR = [], dV = [], dL = [];
+    q.V.forEach(v => q.N.forEach(n => { if (n.v > 0) dP.push({ v:Math.round(v.v / n.v * 100) / 100, pen:5 + v.pen + n.pen }); }));
+    q.V.forEach(v => q.P.forEach(p => { if (p.v > 0) { const k = Math.round(v.v / p.v); if (k > 0 && k < 100000) dN.push({ v:k, pen:5 + v.pen + p.pen }); } }));
+    q.V.forEach(v => q.N.forEach(n => q.L.forEach(l => dR.push({ v:Math.round((v.v - l.v) / n.v * 100) / 100, pen:5 + v.pen + n.pen + l.pen }))));
+    q.V.forEach(v => q.N.forEach(n => q.R.forEach(r => dL.push({ v:Math.round((v.v - n.v * r.v) * 100) / 100, pen:5 + v.pen + n.pen + r.pen }))));
+    q.P.forEach(p => q.N.forEach(n => dV.push({ v:Math.round(p.v * n.v * 100) / 100, pen:5 + p.pen + n.pen })));
+    q.R.forEach(r => q.N.forEach(n => q.L.forEach(l => dV.push({ v:Math.round((n.v * r.v + l.v) * 100) / 100, pen:5 + r.pen + n.pen + l.pen }))));
+    const P = cap(dedupe(b.P.concat(dP.filter(c => c.v > 0), b.P.length ? [] : [NONE]))), N = cap(dedupe(b.N.concat(dN))).slice(0, 8);
+    const R = cap(dedupe(b.R.concat(dR.filter(c => c.v > 0), b.R.length ? [] : [NONE]))), V = cap(dedupe(b.V.concat(dV, b.V.length ? [] : [NONE])));
+    const L = cap(dedupe(b.L.concat(o.latRaw != null ? dL : [], [{ v:null, pen:o.latRaw != null ? 6 : 0 }])));
+    /* deux lectures ne comptent comme différentes que si l'écart dépasse l'arrondi du centime */
+    const diff = (a, c) => a.n.v !== c.n.v || ((a.p.v == null) !== (c.p.v == null)) || (a.p.v != null && Math.abs(a.p.v - c.p.v) > 0.015) || ((a.r.v == null) !== (c.r.v == null)) || (a.r.v != null && Math.abs(a.r.v - c.r.v) > 0.015);
+    const tops = [];
+    for (const n of N) {
+      const tol = 0.0055 * n.v + 0.03;
+      for (const v of V) {
+        const ps = P.map(p => { let e1 = null, s = 0; if (p.v != null && v.v != null) { e1 = Math.abs(p.v * n.v - v.v) / tol; s = e1 > 1 ? 60 : 2 * e1; } return { p, e1, s:p.pen + s }; }).sort((x, y) => x.s - y.s).slice(0, 4);
+        const rls = [];
+        for (const r of R) for (const l of L) { let e2 = null, s = 0; if (v.v != null && r.v != null && l.v != null) { e2 = Math.abs(v.v - n.v * r.v - l.v) / tol; s = e2 > 1 ? 60 : 2 * e2; } rls.push({ r, l, e2, s:r.pen + l.pen + s }); }
+        rls.sort((x, y) => x.s - y.s);
+        for (const a of ps) for (const c of rls.slice(0, 4)) {
+          const plaus = (c.r.v != null && a.p.v != null && a.p.v > 0 && (c.r.v / a.p.v > 3 || c.r.v / a.p.v < 0.33)) ? 25 : 0;
+          tops.push({ n, v, p:a.p, r:c.r, l:c.l, e1:a.e1, e2:c.e2, score:n.pen + v.pen + a.s + c.s + plaus + (a.e1 == null && c.e2 == null ? 8 : 0) });
+        }
+      }
+    }
+    if (!tops.length) return null;
+    tops.sort((x, y) => x.score - y.score);
+    const best = tops[0];
+    const alt = tops.find(c => diff(c, best) && (c.e1 == null || c.e1 <= 1) && (c.e2 == null || c.e2 <= 1)) || null;
+    return { best, alt };
+  };
+  let res = run(2), bad = res && ((res.best.e1 != null && res.best.e1 > 1) || (res.best.e2 != null && res.best.e2 > 1));
+  if (!res || bad || (res.best.e1 == null && res.best.e2 == null)) { const r2 = run(9); if (r2 && (!res || r2.best.score < res.best.score)) res = r2; }
+  if (!res) return null;
+  const { best, alt } = res;
+  bad = (best.e1 != null && best.e1 > 1) || (best.e2 != null && best.e2 > 1);
+  const verified = best.e1 != null || best.e2 != null;
+  const changedMain = best.n.pen > 0 || best.p.pen > 0 || best.r.pen > 0;
+  let status = bad ? 'check' : (!verified ? 'unverified' : (changedMain ? 'fixed' : 'ok'));
+  if (!bad && verified && alt && alt.score - best.score < 2) status = 'check';
+  const notes = [];
+  const rd = x => String(x).replace('.', ',');
+  const readAs = raw => String(raw == null ? '' : raw).trim();
+  if (best.n.pen > 0 && o.partsRaw != null) notes.push(`Parts : j'ai lu ${readAs(o.partsRaw)}, corrigé en ${rd(best.n.v)} (les chiffres de la ligne se recoupent ainsi).`);
+  if (best.p.pen > 0 && best.p.v != null) notes.push(`Cours corrigé en ${rd(Math.round(best.p.v * 100) / 100)} €.`);
+  if (best.r.pen > 0 && best.r.v != null) notes.push(`Prix de revient corrigé en ${rd(Math.round(best.r.v * 100) / 100)} €.`);
+  if (bad) notes.push('Les chiffres de cette ligne ne se recoupent pas. Compare avec ta capture et corrige si besoin.');
+  else if (!verified) notes.push('Je n’ai pas pu recouper cette ligne avec d’autres chiffres.');
+  else if (status === 'check') notes.push('Deux lectures sont possibles. Vérifie avec ta capture.');
+  return {
+    parts:best.n.v, price:best.p.v == null ? null : round4(best.p.v), pru:best.r.v == null ? null : round4(best.r.v),
+    value:best.v.v, vOk:best.v.v != null && best.v.pen < 5, latent:best.l.v, status, notes, score:best.score, mainFixed:changedMain
+  };
+}
+/* --- Lecture de la page « portefeuille » de BoursoBank --- */
+const EURG = '(?:€|E|C|¢|e)';
+const ANCHOR_RE = new RegExp('^\\s*(\\d[\\d ]*(?:[.,]\\d+)?)\\s*' + EURG + '?\\s*[/|\\\\!Il]\\s*(\\d{1,5}(?:[.,]\\d+)?)\\s*[>›»]?\\s*$');
+const COURS_RE = new RegExp('^\\s*(\\d[\\d ]*(?:[.,]\\d+)?)\\s*' + EURG + '?\\s*([+-])\\s*(\\d+(?:[.,]\\d+)?)\\s*[%*”"\'°o]*\\s*(.*)$');
+const COURS2_RE = new RegExp('^\\s*(\\d[\\d ]*(?:[.,]\\d+)?)\\s*' + EURG + '?\\s+(\\d+(?:[.,]\\d+)?)\\s*[%*”"\'°]\\s*(.*)$');
+const LAT_RE = new RegExp('([+-]?)\\s*(\\d[\\d ]*(?:[.,]\\d+)?)\\s*' + EURG + '?\\s*$');
+const VALF_RE = new RegExp('(\\d[\\d ]*(?:[.,]\\d{0,4})?)\\s*(€|E|C|¢)?\\s*$');
+const HEAD_RE = /^(valeur|cours|px\.?|trier|montant|comptes|ordres|listes|march|menu|plan d|épargner|dès|risque|total|évaluation|solde|\+\/-)/i;
+function normLine(t){ return String(t || '').replace(/[  ]/g, ' ').replace(/[−–—]/g, '-').replace(/\s+/g, ' ').trim(); }
+function orderLines(lines){
+  const L = lines.slice().sort((a, b) => (a.y0 + a.y1) - (b.y0 + b.y1));
+  const out = []; let i = 0;
+  while (i < L.length) {
+    const g = [L[i]]; let j = i + 1;
+    const tol = 0.5 * (L[i].y1 - L[i].y0);
+    while (j < L.length && Math.abs((L[j].y0 + L[j].y1) / 2 - (L[i].y0 + L[i].y1) / 2) < tol) { g.push(L[j]); j++; }
+    g.sort((a, b) => a.x0 - b.x0); out.push(...g); i = j;
+  }
+  return out;
+}
+function coursOf(t){
+  let m = t.match(COURS_RE), tail = '';
+  if (m) tail = m[4]; else { m = t.match(COURS2_RE); if (m) tail = m[3]; }
+  if (!m) return null;
+  const lm = tail.match(LAT_RE);
+  return { price:m[1], sign:lm ? lm[1] : '', lat:lm ? lm[2] : null };
+}
+function buildRow(chunk, aLine, a){
+  const o = { pruRaw:a[1], partsRaw:a[2], priceRaw:null, latRaw:null, latSign:'', valFrags:[] };
+  const names = [];
+  const lines = chunk.map(l => ({ l, t:l.t.replace(/[»>›<«¨]+/g, ' ').replace(/\s+/g, ' ').trim() })).filter(x => x.t);
+  /* la ligne « cours + % » donne la hauteur de la ligne ; la +/- latente est à droite, à la même hauteur */
+  let cy = null;
+  lines.forEach(x => {
+    if (o.priceRaw != null) return;
+    const c = coursOf(x.t);
+    if (c) { o.priceRaw = c.price; o.latRaw = c.lat; o.latSign = c.sign; x.done = true; cy = (x.l.y0 + x.l.y1) / 2; }
+  });
+  lines.forEach(x => {
+    if (x.done) return;
+    let t = x.t;
+    const yc = (x.l.y0 + x.l.y1) / 2, h = Math.max(10, x.l.y1 - x.l.y0);
+    if (cy != null && o.latRaw == null && Math.abs(yc - cy) < 0.6 * h ) {
+      const lm = t.match(LAT_RE);
+      if (lm && /\d[,.]\d{2}\s*[€EC¢e]?\s*$/.test(t)) { o.latRaw = lm[2]; o.latSign = lm[1]; return; }
+    }
+    const m = t.match(VALF_RE);
+    if (m && (m[2] || /[.,]/.test(m[1]))) { o.valFrags.push(m[1].trim()); t = t.slice(0, m.index).trim(); }
+    const letters = (t.match(/[A-Za-zÀ-ÿ]/g) || []).length, upp = (t.match(/[A-ZÀ-Þ]/g) || []).length;
+    if (letters >= 3 && upp / letters > 0.55 && !HEAD_RE.test(t)) names.push(t.replace(/[|_~]+/g, ' ').replace(/\s+/g, ' ').trim());
+  });
+  const ys = chunk.concat([aLine]).filter(x => x.y1 != null);
+  const box = ys.length ? { y0:Math.min(...ys.map(x => x.y0)), y1:Math.max(...ys.map(x => x.y1)) } : null;
+  return { o, name:names.join(' ').replace(/\s+/g, ' ').trim(), box };
+}
+function parseCapture(ocr){
+  const raw = Array.isArray(ocr.lines) && ocr.lines.length ? ocr.lines
+    : String(ocr.text || '').split('\n').map((t, i) => ({ text:t, x0:0, x1:0, y0:i * 40, y1:i * 40 + 30 }));
+  const L = orderLines(raw.map(l => Object.assign({}, l, { t:normLine(l.text) })).filter(l => l.t));
+  const out = { total:null, cash:null, cashAuto:false, rows:[], complete:false, started:false };
+  const startIdx = L.findIndex(l => /px\.?\s*revient|quantit/i.test(l.t));
+  let endIdx = -1;
+  for (let i = Math.max(0, startIdx + 1); i < L.length; i++) if (/plan d.?\s*[ée]pargne|[ée]pargner chaque|automatiquement et sans|^comptes\s+ordres/i.test(L[i].t)) { endIdx = i; break; }
+  out.started = startIdx >= 0; out.complete = startIdx >= 0 && endIdx >= 0;
+  /* total du compte, en haut de la page */
+  const topN = startIdx >= 0 ? startIdx : 0;
+  for (let i = 0; i < topN; i++) {
+    if (/latent|trier|valeur|montant/i.test(L[i].t)) break;
+    const m = L[i].t.match(new RegExp('(\\d{1,3}(?: ?\\d{3})*,\\d{2})\\s*' + EURG));
+    if (m) { const v = numCands(m[1])[0]; if (v && v.v > 0) { out.total = v.v; break; } }
+  }
+  const full = L.map(l => l.t).join('\n');
+  const cm = full.match(new RegExp('Solde\\s+Esp[eèé]ces[^\\n]*?(?:\\d{2}/\\d{2}/\\d{4})?[^\\d\\n]*(\\d[\\d ]*,\\d{2})'));
+  if (cm) { const v = numCands(cm[1])[0]; if (v) out.cash = v.v; }
+  let from = startIdx >= 0 ? startIdx + 1 : 0;
+  const to = endIdx >= 0 ? endIdx : L.length;
+  for (let i = from; i < to; i++) {
+    const a = L[i].t.match(ANCHOR_RE);
+    if (!a) continue;
+    const r = buildRow(L.slice(from, i), L[i], a);
+    const s = solveRow(r.o);
+    if (s && s.parts > 0 && r.name) out.rows.push(Object.assign({ name:r.name, box:r.box }, s));
+    from = i + 1;
+  }
+  deriveCash(out);
+  return out;
+}
+/* Espèces = total du compte − valeur des lignes (seulement si toute la liste est visible) */
+function deriveCash(out){
+  if (out.cash != null || out.total == null || !out.complete || !out.rows.length) return;
+  if (out.rows.some(r => r.value == null || !r.vOk)) return;
+  const diff = Math.round((out.total - out.rows.reduce((a, r) => a + r.value, 0)) * 100) / 100;
+  if (diff < -1.5) return;                       /* les lignes dépassent le total : un chiffre est faux, on ne devine pas */
+  out.cash = Math.max(0, diff); out.cashAuto = true;
+}
+/* Relit en grand les lignes qui ne se recoupent pas */
+const RANK = { ok:0, fixed:1, unverified:2, check:3 };
+async function rereadRows(worker, cv, parsed, onStep){
+  const todo = parsed.rows.filter(r => r.box && (r.status === 'check' || (r.status === 'fixed' && r.mainFixed))).slice(0, 6);
+  for (let k = 0; k < todo.length; k++) {
+    const r = todo[k];
+    if (onStep) onStep(k + 1, todo.length);
+    const pad = 10, crop = cropCanvas(cv, r.box.y0 - pad, r.box.y1 + pad, 3);
+    let p2 = null;
+    try { p2 = parseCapture(await ocrCanvas(worker, crop, 6)); } catch (e) { p2 = null; }
+    if (!p2 || !p2.rows.length) continue;
+    const tk = new Set(tokensOf(r.name));
+    const cand = p2.rows.slice().sort((a, b) => tokensOf(b.name).filter(t => tk.has(t)).length - tokensOf(a.name).filter(t => tk.has(t)).length)[0];
+    if (RANK[cand.status] < RANK[r.status] || (RANK[cand.status] === RANK[r.status] && cand.score < r.score)) {
+      Object.assign(r, { parts:cand.parts, price:cand.price, pru:cand.pru, value:cand.value, vOk:cand.vOk, latent:cand.latent, status:cand.status, notes:cand.notes, score:cand.score, mainFixed:cand.mainFixed });
+      r.reread = true;
+    }
+  }
+  deriveCash(parsed);
+}
 const STOP = new Set(['UCITS', 'ETF', 'ACC', 'EUR', 'CAPITALISATION', 'DIST', 'THE', 'DE', 'LA', 'LE', 'DU', 'SA', 'SE', 'PLC', 'NV']);
 function tokensOf(x){ return String(x || '').toUpperCase().replace(/[()]/g, ' ').split(/[^A-Z0-9&À-Ý-]+/).filter(t => t.length > 1 && !STOP.has(t)); }
-function matchLineByName(name, isin, taken){
+function matchLineByName(name, isin, taken, price){
   if (isin) { const l = state.lines.find(x => x.isin && x.isin === isin && !taken.has(x.id)); if (l) return l; }
   const kind = guessKind(name), tk = new Set(tokensOf(name));
   let best = null, bs = 0;
@@ -2216,6 +2525,7 @@ function matchLineByName(name, isin, taken){
     let sc = 0;
     new Set(tokensOf(l.name + ' ' + l.short + ' ' + l.ticker)).forEach(t => { if (tk.has(t)) sc += 1; });
     if (kind !== 'custom' && l.kind === kind) sc += 3;
+    if (price > 0 && l.price > 0 && Math.abs(l.price - price) / price < 0.05) sc += 2;
     if (sc > bs) { bs = sc; best = l; }
   });
   return bs >= 3 ? best : null;
@@ -2230,6 +2540,14 @@ function catalogByName(name){
   });
   return bs >= 2 ? best : null;
 }
+function sameRow(x, y){
+  const a = new Set(tokensOf(x.name)), b = new Set(tokensOf(y.name));
+  if (!a.size || !b.size) return false;
+  let c = 0; a.forEach(t => { if (b.has(t)) c++; });
+  const jac = c / (a.size + b.size - c);
+  const sameNums = x.parts === y.parts && x.price && y.price && Math.abs(x.price - y.price) / y.price < 0.02;
+  return jac >= 0.8 || (sameNums && jac >= 0.5);
+}
 function startImport(){
   const f = $('cap-file');
   f.value = '';
@@ -2243,130 +2561,215 @@ async function runImport(files){
   openDlg(`<h2 id="dlg-title">Lecture de ta capture</h2><div class="spinner" aria-hidden="true"></div>
     <p class="muted" style="text-align:center" id="ocr-status">${firstTime ? 'La première fois, l’appli télécharge son outil de lecture (quelques Mo).' : 'Ça prend quelques secondes.'}</p>
     <div class="dlg-actions"><button class="btn btn-line" data-action="close-dlg">Arrêter</button></div>`);
+  const say = txt => { const el = $('ocr-status'); if (el && run === importRun) el.textContent = txt; };
+  let worker = null;
   try {
-    const merged = { cash:null, lines:[] };
+    worker = await makeWorker();
+    const merged = { rows:[], cash:null, cashAuto:false, total:null, complete:true, started:true };
     for (let i = 0; i < imgs.length; i++) {
-      const txt = await ocrImage(await prepImage(imgs[i]), (st, pr) => {
-        const el = $('ocr-status'); if (!el || run !== importRun) return;
-        el.textContent = /recogniz/.test(st) ? `Lecture${imgs.length > 1 ? ` (${i + 1}/${imgs.length})` : ''}… ${Math.round(pr * 100)} %` : 'Préparation de la lecture…';
-      });
+      const tag = imgs.length > 1 ? ` (${i + 1}/${imgs.length})` : '';
+      say('Préparation de l’image…');
+      const cv = await prepCanvas(imgs[i]);
       if (run !== importRun) return;
-      const r = parseBourso(txt);
-      if (r.cash != null) merged.cash = r.cash;
-      r.lines.forEach(x => { if (!merged.lines.some(y => y.name === x.name)) merged.lines.push(x); });
+      ocrProg = (st, pr) => { if (/recogniz/.test(st)) say(`Lecture${tag}… ${Math.round(pr * 100)} %`); };
+      const parsed = parseCapture(await ocrCanvas(worker, cv, 3));
+      if (run !== importRun) return;
+      ocrProg = null;
+      await rereadRows(worker, cv, parsed, (k, n) => say(`Je vérifie les chiffres${tag}… ${k}/${n}`));
+      if (run !== importRun) return;
+      if (parsed.cash != null) { merged.cash = parsed.cash; merged.cashAuto = parsed.cashAuto; }
+      if (parsed.total != null) merged.total = parsed.total;
+      merged.complete = merged.complete && parsed.complete;
+      parsed.rows.forEach(x => {
+        const k = merged.rows.findIndex(y => sameRow(y, x));
+        if (k < 0) merged.rows.push(x);
+        else if (RANK[x.status] < RANK[merged.rows[k].status]) merged.rows[k] = x;
+      });
     }
     try { localStorage.setItem('ms-ocr-ready', '1'); } catch (e) { /* rien */ }
+    if (imgs.length > 1 && merged.cashAuto) { merged.cash = null; merged.cashAuto = false; }
     buildImportDraft(merged);
   } catch (e) {
     if (run !== importRun) return;
     openDlg(`<h2 id="dlg-title">Lecture impossible</h2><p>${navigator.onLine === false ? 'La première lecture a besoin d’internet pour télécharger l’outil. Réessaie avec une connexion.' : 'La capture n’a pas pu être lue. Réessaie, ou mets à jour à la main.'}</p>
       <div class="dlg-actions"><button class="btn btn-line" data-action="close-dlg">Fermer</button><button class="btn btn-primary" data-action="open-prices">À la main</button></div>`);
+  } finally {
+    ocrProg = null;
+    if (worker) { try { await worker.terminate(); } catch (e) { /* rien */ } }
   }
 }
+/* --- Vérification par toi : tout est modifiable avant de valider --- */
+const nv = x => { const v = typeof x === 'number' ? x : parseNum(x); return isFinite(v) ? v : NaN; };
+const fmtIn = x => (x == null || !isFinite(x)) ? '' : String(Math.round(x * 10000) / 10000).replace('.', ',');
 function buildImportDraft(j){
-  const rows = Array.isArray(j && j.lines) ? j.lines : [];
-  const seen = new Set(), items = [];
-  rows.forEach(r => {
-    if (!r || typeof r !== 'object') return;
-    const l = matchLineByName(r.name || '', r.isin ? String(r.isin).toUpperCase() : '', seen);
-    const parts = num(r.parts, NaN), price = num(r.price, NaN), pru = num(r.pru, NaN);
-    if (l) {
-      if (seen.has(l.id)) return;
-      seen.add(l.id);
-      items.push({ type:'match', id:l.id, parts:isFinite(parts) && parts >= 0 ? parts : l.parts, price:isFinite(price) && price > 0 ? price : l.price, pru:isFinite(pru) && pru > 0 ? pru : null });
-    } else if (isFinite(parts) && parts > 0) {
-      items.push({ type:'new', name:String(r.name || 'Nouvelle ligne').slice(0, 80), isin:r.isin ? String(r.isin).toUpperCase().slice(0, 14) : '', parts, price:isFinite(price) && price > 0 ? price : 0, pru:isFinite(pru) && pru > 0 ? pru : (isFinite(price) ? price : 0), add:true });
-    }
+  const found = Array.isArray(j && j.rows) ? j.rows : [];
+  const taken = new Set(), rows = [];
+  found.forEach(r => {
+    const l = matchLineByName(r.name || '', '', taken, r.price);
+    if (l) taken.add(l.id);
+    rows.push({ name:r.name, parts:r.parts, price:r.price, pru:r.pru, status:r.status, notes:r.notes || [], reread:!!r.reread, assign:l ? l.id : 'new', add:true });
   });
-  if (!items.length) {
+  if (!rows.length) {
     importDraft = null;
     openDlg(`<h2 id="dlg-title">Rien trouvé sur la capture</h2>
-      <p>Aucune ligne n'a été lue. Fais une capture de la page de ton compte dans l'appli BoursoBank, avec la liste de tes lignes bien visible (prix de revient / quantité).</p>
+      <p>Aucune ligne n'a été lue. Ouvre la page de ton compte dans l'appli BoursoBank, avec la liste de tes lignes (prix de revient / quantité) bien visible, puis refais une capture.</p>
       <div class="dlg-actions"><button class="btn btn-line" data-action="close-dlg">Fermer</button><button class="btn btn-primary" data-action="import">Réessayer</button></div>`);
     return;
   }
-  const missing = state.lines.filter(l => l.parts > 0 && !seen.has(l.id)).map(l => ({ type:'missing', id:l.id, sold:false }));
-  const cash = num(j && j.cash, NaN);
   const start = !state.lines.some(l => +l.parts > 0) && !state.journal.some(e => ['buy', 'setup', 'start'].includes(e.type));
-  importDraft = { items:items.concat(missing), cash:isFinite(cash) && cash >= 0 ? round2(cash) : null, start };
+  const cash = num(j && j.cash, NaN);
+  importDraft = { rows, sold:{}, cash:isFinite(cash) && cash >= 0 ? round2(cash) : null, cashAuto:!!(j && j.cashAuto), start, depTouched:false, total:j && j.total };
   showImportReview();
 }
 function importNumbers(){
   const d = importDraft; let buys = 0, sells = 0;
-  const changes = [];
-  d.items.forEach(it => {
-    if (it.type === 'match') {
-      const l = lineById(it.id); const dq = Math.round((it.parts - l.parts) * 10000) / 10000;
-      let bp = it.price;
-      if (dq > 0 && it.pru && l.pru >= 0) { const est = (it.parts * it.pru - l.parts * l.pru) / dq; if (isFinite(est) && est > 0 && Math.abs(est - it.price) / it.price < 0.15) bp = round2(est); }
-      if (dq > 0) buys += dq * bp; if (dq < 0) sells += -dq * it.price;
-      changes.push({ it, l, dq, bp });
-    } else if (it.type === 'new' && it.add) buys += it.parts * it.pru;
-    else if (it.type === 'missing' && it.sold) { const l = lineById(it.id); sells += lineValue(l); }
+  const changes = [], news = [], used = new Set();
+  d.rows.forEach(r => {
+    r.dup = false;
+    if (r.assign === 'skip') return;
+    const parts = nv(r.parts), price = nv(r.price), pru = nv(r.pru);
+    if (r.assign === 'new') {
+      if (r.add !== false && parts > 0) { news.push(r); buys += parts * (pru > 0 ? pru : (price > 0 ? price : 0)); }
+      return;
+    }
+    const l = lineById(r.assign); if (!l) return;
+    if (used.has(l.id)) { r.dup = true; return; }
+    used.add(l.id);
+    const p = parts >= 0 ? parts : l.parts, pr = price > 0 ? price : l.price;
+    const dq = Math.round((p - l.parts) * 10000) / 10000;
+    let bp = pr;
+    if (dq > 0 && pru > 0 && l.pru >= 0 && pr > 0) { const est = (p * pru - l.parts * l.pru) / dq; if (isFinite(est) && est > 0 && Math.abs(est - pr) / pr < 0.15) bp = round2(est); }
+    if (dq > 0) buys += dq * bp; if (dq < 0) sells += -dq * pr;
+    changes.push({ r, l, dq, bp, parts:p, price:pr, pru:pru > 0 ? pru : null });
   });
+  const missing = state.lines.filter(l => l.parts > 0 && !used.has(l.id));
+  missing.forEach(l => { if (d.sold[l.id]) sells += lineValue(l); });
   const oldCash = +state.cash || 0;
   let deposit, newCash;
   if (d.cash != null) { newCash = d.cash; deposit = round2(Math.max(0, buys - sells + (newCash - oldCash))); }
   else { deposit = round2(Math.max(0, buys - sells - oldCash)); newCash = round2(Math.max(0, oldCash + deposit + sells - buys)); }
-  return { buys, sells, deposit, newCash, changes };
+  return { buys, sells, deposit, newCash, changes, news, missing };
+}
+const BADGES = { ok:['Lu et recoupé', 'ok'], fixed:['Corrigé automatiquement', 'fix'], check:['À vérifier', 'bad'], unverified:['Non recoupé', 'mute'] };
+function importRowHTML(r, i){
+  const l = lineById(r.assign);
+  const opts = state.lines.map(x => `<option value="${esc(x.id)}"${r.assign === x.id ? ' selected' : ''}>${esc(x.short)}</option>`).join('')
+    + `<option value="new"${r.assign === 'new' ? ' selected' : ''}>Nouvelle ligne</option><option value="skip"${r.assign === 'skip' ? ' selected' : ''}>Ne pas utiliser</option>`;
+  const b = BADGES[r.status] || BADGES.unverified;
+  const fld = (k, label) => `<label class="field">${label}<input inputmode="decimal" data-imp="${k}" data-i="${i}" value="${esc(fmtIn(r[k]))}"></label>`;
+  return `<div class="imp-row st-${r.status}" id="imp-row-${i}">
+    <div class="imp-top"><span class="swatch" style="--c:${l ? colorOf(l) : 'var(--ink-3)'}"></span>
+      <select data-imp="assign" data-i="${i}" aria-label="Ligne de l’appli">${opts}</select></div>
+    <p class="imp-read">Sur la capture : ${esc(r.name)}</p>
+    <p><span class="imp-badge b-${b[1]}">${b[0]}${r.reread ? ' · relu en grand' : ''}</span></p>
+    ${r.notes.map(n => `<p class="imp-note">${esc(n)}</p>`).join('')}
+    <div class="imp-grid">${fld('parts', 'Parts')}${fld('price', 'Cours (€)')}${fld('pru', 'Prix de revient (€)')}</div>
+    ${r.assign === 'new' ? `<label class="check" style="border:none;padding:8px 0 0"><input type="checkbox" data-imp="add" data-i="${i}"${r.add !== false ? ' checked' : ''}> L'ajouter à mon portefeuille</label>` : ''}
+    <p class="imp-delta" id="imp-d-${i}"></p>
+    <p class="imp-warn" id="imp-w-${i}" hidden>Cette ligne de l’appli est déjà prise par une autre ligne de la capture.</p>
+  </div>`;
+}
+function rowDeltaHTML(r, nb){
+  if (r.assign === 'skip') return '<span class="muted">Cette ligne est ignorée.</span>';
+  if (r.assign === 'new') return r.add !== false ? `Nouvelle ligne : ${fmtIn(nv(r.parts))} part${nv(r.parts) > 1 ? 's' : ''}.` : '<span class="muted">Pas ajoutée.</span>';
+  const c = nb.changes.find(x => x.r === r); if (!c) return '';
+  const bits = [];
+  if (c.dq > 0) bits.push(`<span class="ok">+${fmtIn(c.dq)} part${c.dq > 1 ? 's' : ''} achetée${c.dq > 1 ? 's' : ''}</span> à environ ${eur(c.bp)}`);
+  else if (c.dq < 0) bits.push(`<span class="neg">${fmtIn(c.dq)} part${c.dq < -1 ? 's' : ''}</span> : une vente ? Vérifie.`);
+  else bits.push(`${fmtIn(c.parts)} part${c.parts > 1 ? 's' : ''}, inchangé`);
+  if (c.l.price > 0 && Math.abs(c.price - c.l.price) > 0.0001) bits.push(`cours ${num2(c.l.price)} → ${num2(c.price)} €`);
+  return bits.join(', ');
+}
+function importSummaryHTML(nb){
+  const d = importDraft, bits = [];
+  nb.changes.forEach(c => {
+    if (c.dq > 0) bits.push(`<li><span class="ok">+${fmtIn(c.dq)}</span> ${esc(c.l.short)} <span class="muted">· environ ${eur(c.dq * c.bp)}</span></li>`);
+    else if (c.dq < 0) bits.push(`<li><span class="neg">${fmtIn(c.dq)}</span> ${esc(c.l.short)} <span class="muted">· vente ?</span></li>`);
+  });
+  nb.news.forEach(r => bits.push(`<li><span class="ok">Nouvelle ligne</span> ${esc(r.name)}</li>`));
+  nb.missing.filter(l => d.sold[l.id]).forEach(l => bits.push(`<li><span class="neg">Vendue</span> ${esc(l.short)}</li>`));
+  const bad = d.rows.filter(r => r.assign !== 'skip' && r.status === 'check' && !r.edited).length;
+  return `<b>Ce qui a changé</b>${bits.length ? `<ul>${bits.join('')}</ul>` : '<p>Aucun achat détecté : seuls les cours seront mis à jour.</p>'}`
+    + (bad ? `<p class="neg">${bad} ligne${bad > 1 ? 's' : ''} à vérifier ci-dessous.</p>` : '');
+}
+function refreshImportLive(){
+  const d = importDraft; if (!d) return;
+  const nb = importNumbers();
+  const sum = $('imp-sum'); if (sum) sum.innerHTML = importSummaryHTML(nb);
+  d.rows.forEach((r, i) => { const el = $('imp-d-' + i); if (el) el.innerHTML = rowDeltaHTML(r, nb); const w = $('imp-w-' + i); if (w) w.hidden = !r.dup; });
+  const dep = $('imp-dep'), wrap = $('imp-dep-wrap');
+  if (dep && !d.depTouched) dep.value = num2(nb.deposit);
+  if (wrap) wrap.hidden = !(nb.buys > 0.01 || nb.deposit > 0);
+  const ok = $('imp-ok');
+  if (ok) ok.disabled = d.rows.some(r => r.dup) || !d.rows.some(r => r.assign !== 'skip');
 }
 function showImportReview(){
   const d = importDraft, nb = importNumbers();
-  const rows = [];
-  nb.changes.forEach(({ it, l, dq, bp }) => {
-    const bits = [];
-    if (dq > 0) bits.push(`<span class="ok">+${dq} part${dq > 1 ? 's' : ''} achetée${dq > 1 ? 's' : ''}</span> à environ ${eur(bp)}`);
-    else if (dq < 0) bits.push(`<span class="neg">${dq} part${dq < -1 ? 's' : ''}</span> (vente)`);
-    else bits.push(`${l.parts} part${l.parts > 1 ? 's' : ''}, inchangé`);
-    if (l.price > 0 && Math.abs(it.price - l.price) > 0.0001) bits.push(`cours ${num2(l.price)} → ${num2(it.price)} €`);
-    rows.push(`<div class="diff"><b><span class="swatch" style="--c:${colorOf(l)};margin-right:8px"></span>${esc(l.short)}</b>${bits.join(', ')}</div>`);
-  });
-  d.items.forEach((it, i) => {
-    if (it.type === 'new') rows.push(`<div class="diff"><b>Nouvelle ligne : ${esc(it.name)}</b>${it.parts} parts à ${eur(it.price)}
-      <label class="check" style="border:none;padding:6px 0 0"><input type="checkbox" data-action-change="imp-add" data-i="${i}"${it.add ? ' checked' : ''}> L'ajouter à mon portefeuille</label></div>`);
-    if (it.type === 'missing') { const l = lineById(it.id); rows.push(`<div class="diff"><b>${esc(l.short)} n'est pas sur la capture</b>
-      <label class="check" style="border:none;padding:6px 0 0"><input type="checkbox" data-action-change="imp-sold" data-i="${i}"${it.sold ? ' checked' : ''}> Je l'ai vendue (sinon on la garde)</label></div>`); }
-  });
-  if (d.cash != null) rows.push(`<div class="diff"><b>Espèces</b>${eur(state.cash)} → ${eur(d.cash)}</div>`);
-  const anyBuy = nb.buys > 0.01;
+  const sc = $('dlg-body') ? $('dlg-body').scrollTop : 0;
+  const miss = nb.missing.map(l => `<div class="imp-row st-miss"><b><span class="swatch" style="--c:${colorOf(l)};margin-right:8px"></span>${esc(l.short)} n'est pas sur la capture</b>
+    <label class="check" style="border:none;padding:6px 0 0"><input type="checkbox" data-imp="sold" data-id="${esc(l.id)}"${d.sold[l.id] ? ' checked' : ''}> Je l'ai vendue (sinon on la garde)</label></div>`).join('');
+  const cashHint = d.cash == null ? 'Laisse vide pour garder le montant actuel.' : (d.cashAuto ? 'Calculé : total du compte moins la valeur des lignes.' : 'Lu sur la capture.');
   openDlg(`<h2 id="dlg-title">${d.start ? 'Ton point de départ' : 'Voici ce que j\'ai lu'}</h2>
-    <p class="muted">Vérifie, puis valide. Tout se met à jour d'un coup.</p>
-    <div style="margin-top:8px">${rows.join('') || '<p class="muted">Aucune ligne trouvée sur la capture.</p>'}</div>
-    ${anyBuy || nb.deposit > 0 ? `<label class="field" style="margin-top:12px">${d.start ? 'Ce que tu as versé au total, environ (€)' : 'Versement de ce mois (€)'}<input inputmode="decimal" id="imp-dep" value="${num2(nb.deposit)}"></label>` : ''}
-    ${anyBuy && !d.start ? `<fieldset class="moods" style="margin-top:14px"><legend>Comment tu te sens ? (facultatif)</legend>${MOODS.map(mm => `<label><input type="radio" name="mood" value="${mm.id}"><span>${mm.emoji}</span>${esc(mm.label)}</label>`).join('')}</fieldset>` : ''}
+    <p class="muted">Vérifie les chiffres. Tu peux tout corriger avant de valider.</p>
+    <div class="imp-sum" id="imp-sum"></div>
+    ${d.rows.map(importRowHTML).join('')}${miss}
+    <label class="field" style="margin-top:12px">Espèces sur le compte (€)<input inputmode="decimal" data-imp="cash" id="imp-cash" value="${esc(fmtIn(d.cash))}" placeholder="${esc(fmtIn(+state.cash || 0))}"></label>
+    <p class="small muted" style="margin-top:4px">${cashHint}</p>
+    <label class="field" style="margin-top:12px" id="imp-dep-wrap">${d.start ? 'Ce que tu as versé au total, environ (€)' : 'Versement de ce mois (€)'}<input inputmode="decimal" id="imp-dep" data-imp="dep" value="${num2(nb.deposit)}"></label>
+    ${nb.buys > 0.01 && !d.start ? `<fieldset class="moods" style="margin-top:14px"><legend>Comment tu te sens ? (facultatif)</legend>${MOODS.map(mm => `<label><input type="radio" name="mood" value="${mm.id}"><span>${mm.emoji}</span>${esc(mm.label)}</label>`).join('')}</fieldset>` : ''}
     <p class="err" id="dlg-err" hidden></p>
-    <div class="dlg-actions"><button class="btn btn-line" data-action="close-dlg">Annuler</button><button class="btn btn-primary" data-action="import-apply"${rows.length ? '' : ' disabled'}>Valider</button></div>`);
+    <div class="dlg-actions"><button class="btn btn-line" data-action="close-dlg">Annuler</button><button class="btn btn-primary" data-action="import-apply" id="imp-ok">Valider</button></div>`);
+  if ($('dlg-body')) $('dlg-body').scrollTop = sc;
+  refreshImportLive();
+}
+function impInput(el){
+  const d = importDraft; if (!d) return;
+  const k = el.dataset.imp, i = +el.dataset.i;
+  if (k === 'parts' || k === 'price' || k === 'pru') { d.rows[i][k] = parseNum(el.value); d.rows[i].edited = true; }
+  else if (k === 'cash') { const v = parseNum(el.value); d.cash = isFinite(v) && v >= 0 ? v : null; d.cashAuto = false; }
+  else if (k === 'dep') d.depTouched = true;
+  refreshImportLive();
+}
+function impChange(el){
+  const d = importDraft; if (!d) return false;
+  const k = el.dataset.imp; if (!k) return false;
+  const i = +el.dataset.i;
+  if (k === 'assign') { d.rows[i].assign = el.value; showImportReview(); return true; }
+  if (k === 'add') { d.rows[i].add = el.checked; showImportReview(); return true; }
+  if (k === 'sold') { d.sold[el.dataset.id] = el.checked; showImportReview(); return true; }
+  return false;
 }
 function applyImport(){
   const d = importDraft; if (!d) return;
   const nb = importNumbers();
+  if (d.rows.some(r => r.dup)) { errBox('Deux lignes de la capture sont reliées à la même ligne de l’appli. Change l’une des deux.'); return; }
   const depEl = $('imp-dep');
   const dep = depEl ? Math.max(0, round2(parseNum(depEl.value) || 0)) : nb.deposit;
   const p = parisNow();
-  const touched = d.items.filter(it => it.type !== 'new').map(it => it.id);
+  const touched = nb.changes.map(c => c.l.id).concat(nb.missing.filter(l => d.sold[l.id]).map(l => l.id));
   const before = { cash:state.cash, deposits:state.totalDeposits, lines:snapshotLines(touched) };
   const orders = [], sold = [], added = [], removed = {};
-  nb.changes.forEach(({ it, l, dq, bp }) => {
+  nb.changes.forEach(({ l, dq, bp, parts, price, pru }) => {
     if (dq > 0) { orders.push({ line:l.id, label:l.short, qty:dq, price:bp }); applyBuy(l, dq, bp); }
-    else if (dq < 0) { sold.push({ line:l.id, label:l.short, qty:-dq, price:it.price }); l.parts = it.parts; }
-    l.price = round2(it.price);
-    if (it.pru) l.pru = it.pru;
+    else if (dq < 0) { sold.push({ line:l.id, label:l.short, qty:-dq, price }); l.parts = parts; }
+    l.price = round2(price);
+    if (pru) l.pru = pru;
   });
-  d.items.forEach(it => {
-    if (it.type === 'new' && it.add) {
-      const kind = guessKind(it.name + ' ' + it.isin);
-      const cat = CATALOG.find(c => c.isin === it.isin) || catalogByName(it.name);
-      const nl = newLineFrom({ name:cat ? cat.name : it.name, short:cat ? cat.short : it.name.split(' ').slice(0, 3).join(' ').slice(0, 20), ticker:cat ? cat.ticker : '', isin:it.isin || (cat ? cat.isin : ''), ter:cat ? cat.ter : 0, kind, status:'buy', target:0, parts:it.parts, price:round2(it.price), pru:it.pru });
-      state.lines.push(nl); added.push(nl.id);
-      orders.push({ line:nl.id, label:nl.short, qty:it.parts, price:round2(it.pru || it.price) });
-    }
-    if (it.type === 'missing' && it.sold) {
-      const l = lineById(it.id); if (!l) return;
-      removed[l.id] = clone(l);
-      sold.push({ line:l.id, label:l.short, qty:l.parts, price:l.price });
-      state.lines = state.lines.filter(x => x.id !== l.id);
-      state.lines.forEach(x => { if (x.countsIn === l.id) x.countsIn = null; });
-    }
+  nb.news.forEach(r => {
+    const name = String(r.name || 'Nouvelle ligne').slice(0, 80);
+    const kind = guessKind(name), cat = catalogByName(name);
+    const parts = nv(r.parts), price = nv(r.price) > 0 ? nv(r.price) : 0, pru = nv(r.pru) > 0 ? nv(r.pru) : price;
+    const nl = newLineFrom({ name:cat ? cat.name : name, short:cat ? cat.short : name.split(' ').slice(0, 3).join(' ').slice(0, 20), ticker:cat ? cat.ticker : '', isin:cat ? cat.isin : '', ter:cat ? cat.ter : 0, kind, status:'buy', target:0, parts, price:round2(price), pru });
+    state.lines.push(nl); added.push(nl.id);
+    orders.push({ line:nl.id, label:nl.short, qty:parts, price:round2(pru || price) });
+  });
+  nb.missing.forEach(l0 => {
+    if (!d.sold[l0.id]) return;
+    const l = lineById(l0.id); if (!l) return;
+    removed[l.id] = clone(l);
+    sold.push({ line:l.id, label:l.short, qty:l.parts, price:l.price });
+    state.lines = state.lines.filter(x => x.id !== l.id);
+    state.lines.forEach(x => { if (x.countsIn === l.id) x.countsIn = null; });
   });
   state.cash = nb.newCash;
   if (depEl) state.cash = round2(Math.max(0, (d.cash != null ? d.cash : (+before.cash || 0) + dep + nb.sells - nb.buys)));
@@ -2377,7 +2780,7 @@ function applyImport(){
     state.journal.push({ id:uid('p'), ts:Date.now(), type:'start', date:p.iso, month:p.ym, deposit:dep, orders, mood:null, note:'Portefeuille de départ, lu sur une capture.', before, added, removed });
     importDraft = null; amountTouched = false; amountEditing = false; amountThisMonth = state.settings.monthly;
     closeDlg(); commit();
-    toast(added.length ? 'C\u2019est noté. Donne une cible à tes nouvelles lignes.' : 'C\u2019est noté : ton portefeuille est à jour.');
+    toast(added.length ? 'C’est noté. Donne une cible à tes nouvelles lignes.' : 'C’est noté : ton portefeuille est à jour.');
     return;
   }
   if (orders.length) state.journal.push({ id:uid('i'), ts:Date.now(), type:'buy', date:p.iso, month:p.ym, deposit:dep, orders, mood:moodEl ? moodEl.value : null, note:'Mis à jour avec une capture.', before, added, removed });
@@ -2420,7 +2823,26 @@ const buzz = () => { try { if (navigator.vibrate) navigator.vibrate(25); } catch
 
 /* --- Réglages --- */
 function getTheme(){ try { return localStorage.getItem(LS_THEME) || 'auto'; } catch (e) { return 'auto'; } }
-function applyTheme(t){ if (t === 'light' || t === 'dark') document.documentElement.setAttribute('data-theme', t); else document.documentElement.removeAttribute('data-theme'); }
+const THEMES = [
+  ['auto', 'Comme le téléphone', '#E8EEEB', '#1E6E5A', '#0F1816'],
+  ['light', 'Forêt', '#E8EEEB', '#1E6E5A', '#14302A'],
+  ['dark', 'Nuit verte', '#0F1816', '#41B595', '#E3EDE9'],
+  ['ocean', 'Océan', '#E3EDF6', '#14689F', '#0F2A44'],
+  ['sand', 'Sable', '#F1EADD', '#B4572B', '#33261A'],
+  ['lavender', 'Lavande', '#ECE9F6', '#5B3FB0', '#241B4B'],
+  ['rose', 'Rose', '#F7E9EE', '#B02E64', '#43162B'],
+  ['midnight', 'Minuit', '#0B1220', '#5AA9F0', '#E6EEFA'],
+  ['sunset', 'Crépuscule', '#1A1220', '#FF8A6B', '#F6ECEF'],
+  ['black', 'Noir pur', '#000000', '#5BD6A8', '#F4F4F5']
+];
+function applyTheme(t){
+  const ok = THEMES.some(x => x[0] === t && t !== 'auto');
+  if (ok) document.documentElement.setAttribute('data-theme', t); else document.documentElement.removeAttribute('data-theme');
+  try {
+    const bg = getComputedStyle(document.documentElement).getPropertyValue('--bg').trim();
+    const m = document.querySelector('meta[name="theme-color"]'); if (m && bg) m.setAttribute('content', bg);
+  } catch (e) { /* rien */ }
+}
 function openSettings(){
   const s = state.settings, th = getTheme();
   openDlg(`<h2 id="dlg-title">Réglages</h2>
@@ -2432,7 +2854,7 @@ function openSettings(){
     <div class="ob-field"><span>Ton courtier</span><div class="radio-row">${[['bourso', 'BoursoBank'], ['other', 'Un autre']].map(([v, l]) => `<button class="chip" data-action="set-chip" data-group="broker" data-v="${v}" aria-pressed="${s.broker === v}">${l}</button>`).join('')}</div></div>
     <input type="hidden" id="set-account" value="${esc(s.account)}"><input type="hidden" id="set-broker" value="${esc(s.broker)}">
     <h3>Apparence</h3>
-    <div class="radio-row">${[['auto', 'Comme le téléphone'], ['light', 'Clair'], ['dark', 'Sombre']].map(([v, l]) => `<button class="chip" data-action="theme" data-v="${v}" aria-pressed="${th === v}">${l}</button>`).join('')}</div>
+    <div class="theme-grid">${THEMES.map(([v, l, a, b, c]) => `<button class="theme-btn" data-action="theme" data-v="${v}" aria-pressed="${th === v}"><span class="theme-dots" style="--a:${a};--b:${b};--c:${c}"><i></i><i></i><i></i></span>${l}</button>`).join('')}</div>
     <h3>Sur ton téléphone</h3>
     ${isStandalone() ? '<p class="small ok">L’appli est installée.</p>' : installPrompt ? '<button class="btn btn-primary btn-small" style="margin-top:6px" data-action="install">Installer l’appli</button>' : '<p class="small muted">Pour l’installer : menu ⋮ de Chrome, puis « Installer l’application ».</p>'}
     <div class="kv" style="margin-top:8px"><span>Cours automatiques</span><button class="btn btn-line btn-small" data-action="open-price-source">${state.settings.priceUrl ? 'Activés' : 'Configurer'}</button></div>
@@ -2533,7 +2955,7 @@ document.addEventListener('click', async ev => {
     case 'cal-next': { let { y, m } = calMonth; m += 1; if (m > 12) { m = 1; y += 1; } calMonth = { y, m }; calSel = null; render(); break; }
     case 'cal-day': calSel = calSel === el.dataset.iso ? null : el.dataset.iso; render(); break;
     case 'copy': { const ok = await copyText(el.dataset.copy); toast(ok ? `ISIN ${el.dataset.copy} copié.` : `ISIN : ${el.dataset.copy}`); break; }
-    case 'theme': { const v = el.dataset.v; try { localStorage.setItem(LS_THEME, v); } catch (e) { /* rien */ } applyTheme(v); el.parentElement.querySelectorAll('.chip').forEach(c => c.setAttribute('aria-pressed', String(c === el))); break; }
+    case 'theme': { const v = el.dataset.v; try { localStorage.setItem(LS_THEME, v); } catch (e) { /* rien */ } applyTheme(v); el.parentElement.querySelectorAll('.theme-btn').forEach(c => c.setAttribute('aria-pressed', String(c === el))); break; }
     case 'copy-backup': { const ok = await copyText(JSON.stringify(state)); toast(ok ? 'Sauvegarde copiée. Colle-la dans une note.' : 'Copie impossible sur cet appareil.'); break; }
     case 'export-backup': exportBackup(); break;
     case 'import-backup-file': { const f = $('backup-file'); f.value = ''; f.click(); break; }
@@ -2593,8 +3015,7 @@ document.addEventListener('change', ev => {
     return;
   }
   if (el.dataset && el.dataset.actionChange === 'kind') { $('e-stock').hidden = el.value !== 'stock'; $('e-custom').hidden = el.value !== 'custom'; return; }
-  if (el.dataset && el.dataset.actionChange === 'imp-add') { importDraft.items[+el.dataset.i].add = el.checked; showImportReview(); return; }
-  if (el.dataset && el.dataset.actionChange === 'imp-sold') { importDraft.items[+el.dataset.i].sold = el.checked; showImportReview(); return; }
+  if (el.dataset && el.dataset.imp && impChange(el)) return;
   const b = el.dataset && el.dataset.bind; if (!b) return;
   const v = parseNum(el.value);
   if (b === 'amount') { if (isFinite(v) && v >= 0) { amountThisMonth = round2(v); amountTouched = true; } amountEditing = false; render(); return; }
@@ -2603,6 +3024,7 @@ document.addEventListener('change', ev => {
 });
 document.addEventListener('input', ev => {
   const el = ev.target, b = el.dataset && el.dataset.bind;
+  if (el.dataset && el.dataset.imp) { impInput(el); return; }
   if (b === 'proj-monthly') { projMonthly = +el.value; $('r-monthly-v').textContent = eur0(projMonthly); $('proj').innerHTML = projectionHTML(); }
   if (b === 'proj-years') { projYears = +el.value; $('r-years-v').textContent = projYears + ' an' + (projYears > 1 ? 's' : ''); $('proj').innerHTML = projectionHTML(); }
   if (el.dataset && el.dataset.actionInput === 'tsum') {
@@ -2624,7 +3046,7 @@ applyTheme(getTheme());
 render();
 setInterval(renderMarket, 60000);
 initPWA();
-window.MaStrategie = { parseBourso, matchLineByName };
+window.MaStrategie = { parseCapture, solveRow, numCands, matchLineByName };
 })();
 </script>
 </body>
