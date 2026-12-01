@@ -1,5 +1,5 @@
 /* Service worker de Ma stratégie : hors ligne, partage de captures, rappel du jour d'investir */
-const VERSION = 'ms-v5';
+const VERSION = 'ms-v6';
 const APP = ['./', './index.html', './manifest.webmanifest', './icon-192.png', './icon-512.png', './icon-maskable-512.png', './apple-touch-icon.png'];
 const CDN = /(^|\.)cdn\.jsdelivr\.net$|^fonts\.googleapis\.com$|^fonts\.gstatic\.com$/;
 
@@ -30,7 +30,7 @@ self.addEventListener('fetch', e => {
   if (req.method === 'POST' && url.origin === location.origin && url.pathname.endsWith('/share-target')) { e.respondWith(shareTarget(req)); return; }
   if (req.method !== 'GET') return;
   if (req.mode === 'navigate') {
-    e.respondWith(fetch(req).then(res => {
+    e.respondWith(fetch(req, { cache:'no-cache' }).then(res => {
       const copy = res.clone();
       caches.open(VERSION).then(c => c.put('./index.html', copy)).catch(() => {});
       return res;

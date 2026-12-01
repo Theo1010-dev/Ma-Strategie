@@ -729,7 +729,7 @@ let lastPlan = null;
 const sampleFn = null;           /* plus d'appel à Claude dans l'appli */
 const imgMax = 3;
 let importDraft = null, importRun = 0;
-let installPrompt = null;
+let installPrompt = null, swReg = null;
 let persistAsked = false;
 
 function snapshot(){
@@ -752,7 +752,20 @@ function commit(rerender = true){
 const isStandalone = () => (window.matchMedia && window.matchMedia('(display-mode: standalone)').matches) || window.navigator.standalone === true;
 function initPWA(){
   if ('serviceWorker' in navigator && location.protocol !== 'file:') {
-    navigator.serviceWorker.register('./sw.js').then(() => writeReminderMeta()).catch(() => {});
+    /* Mises à jour automatiques : l'appli cherche toute seule une nouvelle version et se recharge quand elle est prête */
+    const hadSW = !!navigator.serviceWorker.controller;
+    let waiting = false, reloaded = false;
+    const idle = () => !dlgOpen() && !/^(INPUT|TEXTAREA|SELECT)$/.test((document.activeElement && document.activeElement.tagName) || '');
+    const reloadNow = () => { if (reloaded) return; reloaded = true; location.reload(); };
+    navigator.serviceWorker.addEventListener('controllerchange', () => {
+      if (!hadSW) return; /* première installation : rien à recharger */
+      if (idle()) reloadNow(); else waiting = true;
+    });
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'hidden' && waiting) reloadNow();
+      if (document.visibilityState === 'visible' && swReg) swReg.update().catch(() => {});
+    });
+    navigator.serviceWorker.register('./sw.js').then(reg => { swReg = reg; writeReminderMeta(); reg.update().catch(() => {}); }).catch(() => {});
   }
   window.addEventListener('beforeinstallprompt', e => { e.preventDefault(); installPrompt = e; render(); });
   window.addEventListener('appinstalled', () => { installPrompt = null; toast('Ma stratégie est installée sur ton téléphone.'); render(); });
